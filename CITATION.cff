@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this code in your research, please cite this repository."
+title: "Aeroengine Turbine Blade Defect Assessment"
+type: software
+authors:
+  - alias: "dw"
+license: Apache-2.0
